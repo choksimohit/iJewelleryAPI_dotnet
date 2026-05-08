@@ -1,0 +1,559 @@
+[
+  {
+    "ContainingType": "iJewelleryApi.Controllers.AuthController",
+    "Method": "GetUserAuthentication",
+    "RelativePath": "api/Auth/getUserAuthentication",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageURL",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserID",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.AuthController",
+    "Method": "GetUserAuthenticationAll",
+    "RelativePath": "api/Auth/getUserAuthenticationAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageURL",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.AuthController",
+    "Method": "ValidateUser",
+    "RelativePath": "api/Auth/validateUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "iJewelleryApi.Models.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.CustomerController",
+    "Method": "GetCustomerLedger",
+    "RelativePath": "api/Customer/getCustomerLedger",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.CustomerController",
+    "Method": "GetCustomersByAddress",
+    "RelativePath": "api/Customer/getCustomersByAddress",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "address",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.CustomerController",
+    "Method": "GetCustomersById",
+    "RelativePath": "api/Customer/getCustomersById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "custId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.CustomerController",
+    "Method": "GetCustomersByMobile",
+    "RelativePath": "api/Customer/getCustomersByMobile",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mobile",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.CustomerController",
+    "Method": "GetCustomersByName",
+    "RelativePath": "api/Customer/getCustomersByName",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.CustomerController",
+    "Method": "InsertCustomerLedger",
+    "RelativePath": "api/Customer/insertCustomerLedger",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "iJewelleryApi.Models.InsertCustomerLedgerRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.CustomerController",
+    "Method": "UpsertCustomer",
+    "RelativePath": "api/Customer/upsertCustomer",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "iJewelleryApi.Models.UpsertCustomerRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "DeleteLoan",
+    "RelativePath": "api/Loan/deleteLoan",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loanNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "createdBy",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetAllLoans",
+    "RelativePath": "api/Loan/getAllLoans",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loanNumber",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetAllLoansByAddress",
+    "RelativePath": "api/Loan/getAllLoansByAddress",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "address",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetAllLoansByMobile",
+    "RelativePath": "api/Loan/getAllLoansByMobile",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mobile",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetAllLoansByName",
+    "RelativePath": "api/Loan/getAllLoansByName",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetAllLoansBySource",
+    "RelativePath": "api/Loan/getAllLoansBySource",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loanSourceId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetLoanByLoanAmountGreaterThan",
+    "RelativePath": "api/Loan/getLoanByLoanAmountGreaterThan",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "amount",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "loanSourceId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetLoanByNameSearchQuery",
+    "RelativePath": "api/Loan/getLoanByNameSearchQuery",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetLoanForClosure",
+    "RelativePath": "api/Loan/getLoanForClosure",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loanNumber",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetLoanTransactions",
+    "RelativePath": "api/Loan/getLoanTransactions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loanNumber",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetMissingLoanNumbers",
+    "RelativePath": "api/Loan/getMissingLoanNumbers",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetMonthsBetween",
+    "RelativePath": "api/Loan/getMonthsBetween",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FromDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "ToDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "GetNextLoanNumber",
+    "RelativePath": "api/Loan/getNextLoanNumber",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "InsertLoan",
+    "RelativePath": "api/Loan/insertLoan",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "iJewelleryApi.Models.InsertLoanRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "UpdateLoan",
+    "RelativePath": "api/Loan/updateLoan",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "iJewelleryApi.Models.UpdateLoanRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "UpdateLoanClosure",
+    "RelativePath": "api/Loan/updateLoanClosure",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "iJewelleryApi.Models.UpdateLoanClosureRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "UpdateLoanSource",
+    "RelativePath": "api/Loan/updateLoanSource",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "iJewelleryApi.Models.UpdateLoanSourceRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.LoanController",
+    "Method": "UpdatePartLoan",
+    "RelativePath": "api/Loan/updatePartLoan",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "iJewelleryApi.Models.UpdatePartLoanRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.MasterDataController",
+    "Method": "GetAllItemTypes",
+    "RelativePath": "api/MasterData/getAllItemTypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.MasterDataController",
+    "Method": "GetAllLoanSources",
+    "RelativePath": "api/MasterData/getAllLoanSources",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.MasterDataController",
+    "Method": "GetAllLoanSourceUpdateLogs",
+    "RelativePath": "api/MasterData/getAllLoanSourceUpdateLogs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.MasterDataController",
+    "Method": "GetAllMetalTypes",
+    "RelativePath": "api/MasterData/getAllMetalTypes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.MasterDataController",
+    "Method": "GetAllVillages",
+    "RelativePath": "api/MasterData/getAllVillages",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.ReportsController",
+    "Method": "GetDailyTransaction",
+    "RelativePath": "api/Reports/getDailyTransaction",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.ReportsController",
+    "Method": "GetInterestEarned",
+    "RelativePath": "api/Reports/getInterestEarned",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.ReportsController",
+    "Method": "GetLoanSourceWiseAmountTotal",
+    "RelativePath": "api/Reports/getLoanSourceWiseAmountTotal",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "iJewelleryApi.Controllers.ReportsController",
+    "Method": "GetLoanTransactions",
+    "RelativePath": "api/Reports/getLoanTransactions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "loanNumber",
+        "Type": "System.Int64",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

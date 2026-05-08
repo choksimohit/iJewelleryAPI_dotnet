@@ -1,0 +1,6 @@
+@iJewelleryApi_HostAddress = http://localhost:5227
+
+GET {{iJewelleryApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
